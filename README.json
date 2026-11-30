@@ -19,11 +19,11 @@
                     "id": 589831718,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T23:40:57Z",
-                    "open_issues": 5665,
+                    "last_commit": "2026-11-30T00:12:29Z",
+                    "open_issues": 5672,
                     "owner": "Comfy-Org",
                     "repo": "ComfyUI",
-                    "stars": 149061,
+                    "stars": 149242,
                     "topics": [
                       "ai",
                       "comfy",
@@ -51,7 +51,7 @@
                     "open_issues": 315,
                     "owner": "lllyasviel",
                     "repo": "Fooocus",
-                    "stars": 53994,
+                    "stars": 53999,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:55:42.926Z"
@@ -72,7 +72,7 @@
                     "open_issues": 1161,
                     "owner": "lllyasviel",
                     "repo": "stable-diffusion-webui-forge",
-                    "stars": 13157,
+                    "stars": 13156,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:55:42.926Z"
@@ -96,8 +96,8 @@
                     "id": 1220651210,
                     "language": "TypeScript",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-28T11:48:08Z",
-                    "open_issues": 5,
+                    "last_commit": "2026-11-29T14:49:51Z",
+                    "open_issues": 2,
                     "owner": "orime-org",
                     "repo": "breatic",
                     "stars": 18,
@@ -154,11 +154,11 @@
                     "id": 617136332,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T21:40:13Z",
-                    "open_issues": 39,
+                    "last_commit": "2026-11-29T21:31:22Z",
+                    "open_issues": 27,
                     "owner": "Capsize-Games",
                     "repo": "airunner",
-                    "stars": 1317,
+                    "stars": 1318,
                     "topics": [
                       "ai",
                       "ai-art",
@@ -196,11 +196,11 @@
                     "id": 1198583140,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-28T22:58:06Z",
-                    "open_issues": 39,
+                    "last_commit": "2026-11-30T00:52:06Z",
+                    "open_issues": 40,
                     "owner": "trina-app",
                     "repo": "trina-ax",
-                    "stars": 507,
+                    "stars": 510,
                     "topics": [
                       "agent-skills",
                       "ai-workspace",
@@ -251,7 +251,7 @@
                 "open_issues": 116,
                 "owner": "meta-llama",
                 "repo": "codellama",
-                "stars": 16194,
+                "stars": 16193,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:42.926Z"
@@ -275,11 +275,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:31:31Z",
-                "open_issues": 2677,
+                "last_commit": "2026-11-30T00:40:23Z",
+                "open_issues": 2717,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136506,
+                "stars": 136643,
                 "topics": [
                   "ggml"
                 ]
@@ -298,11 +298,11 @@
                 "id": 599547518,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:06:02Z",
-                "open_issues": 11291,
+                "last_commit": "2026-11-29T14:02:39Z",
+                "open_issues": 11395,
                 "owner": "vllm-project",
                 "repo": "vllm",
-                "stars": 97777,
+                "stars": 97835,
                 "topics": [
                   "amd",
                   "blackwell",
@@ -344,7 +344,7 @@
                 "open_issues": 871,
                 "owner": "oobabooga",
                 "repo": "textgen",
-                "stars": 47755,
+                "stars": 47757,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:42.926Z"
@@ -372,7 +372,7 @@
                 "open_issues": 167,
                 "owner": "nlpxucan",
                 "repo": "WizardLM",
-                "stars": 9472,
+                "stars": 9471,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:42.926Z"
@@ -432,7 +432,7 @@
                 "open_issues": 39,
                 "owner": "lynote-ai",
                 "repo": "humanize-text",
-                "stars": 3451,
+                "stars": 3455,
                 "topics": [
                   "ai-humanizer",
                   "ai-humanizer-api",
@@ -510,11 +510,11 @@
                 "id": 612354784,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:31:31Z",
-                "open_issues": 2677,
+                "last_commit": "2026-11-30T00:40:23Z",
+                "open_issues": 2717,
                 "owner": "ggml-org",
                 "repo": "llama.cpp",
-                "stars": 136506,
+                "stars": 136643,
                 "topics": [
                   "ggml"
                 ]
@@ -537,7 +537,7 @@
                 "open_issues": 871,
                 "owner": "oobabooga",
                 "repo": "textgen",
-                "stars": 47755,
+                "stars": 47757,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:55:42.926Z"
@@ -565,7 +565,7 @@
                 "open_issues": 6,
                 "owner": "MohamedAbdallah-14",
                 "repo": "unslop",
-                "stars": 202,
+                "stars": 201,
                 "topics": [
                   "ai-detection",
                   "ai-plugin",
@@ -620,7 +620,7 @@
                 "open_issues": 1,
                 "owner": "LeulAria",
                 "repo": "volt",
-                "stars": 35,
+                "stars": 36,
                 "topics": [
                   "agent-client-protocol",
                   "ai-agents",
@@ -642,6 +642,48 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "Friday",
+              "description": "🆕🆓 - Desktop app running 20+ coding CLIs on one task board; tasks hand off when one hits its limit",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The open-source alternative to Devin. Friday is your personal AI engineer: give it a task and it plans the work, splits it across Claude Code, Codex and 20 more coding agents, checks the result, and keeps going until it's done.",
+                "homepage": "https://www.tryfridaywork.com",
+                "id": 1433902758,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-11-29T08:10:47Z",
+                "open_issues": 5,
+                "owner": "splashxmoon",
+                "repo": "friday-code",
+                "stars": 131,
+                "topics": [
+                  "ade",
+                  "agent-orchestration",
+                  "agentic-coding",
+                  "ai-agents",
+                  "ai-coding",
+                  "claude-code",
+                  "codex",
+                  "coding-agents",
+                  "cursor",
+                  "desktop-app",
+                  "developer-tools",
+                  "devin-alternative",
+                  "github-copilot",
+                  "mcp",
+                  "multi-agent",
+                  "open-source",
+                  "opencode",
+                  "parallel-agents",
+                  "vibe-coding",
+                  "worktrees"
+                ]
+              },
+              "first_seen": "2026-11-30T00:54:48.389Z"
+            },
             {
               "node_type": "item",
               "title": "YYLO",
@@ -700,7 +742,7 @@
                 "open_issues": 0,
                 "owner": "Whq02",
                 "repo": "MercuryCLI",
-                "stars": 33,
+                "stars": 34,
                 "topics": [
                   "agents",
                   "ai",
@@ -738,8 +780,8 @@
                 "id": 1177098712,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T23:50:44Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T15:34:22Z",
+                "open_issues": 0,
                 "owner": "noambrand",
                 "repo": "Launchpad-CLI",
                 "stars": 25,
@@ -791,7 +833,7 @@
                 "open_issues": 8,
                 "owner": "vostride",
                 "repo": "agent-qa",
-                "stars": 827,
+                "stars": 828,
                 "topics": [
                   "ai-agents",
                   "ai-testing",
@@ -842,11 +884,11 @@
                 "id": 614765452,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:03:01Z",
-                "open_issues": 792,
+                "last_commit": "2026-11-30T00:46:19Z",
+                "open_issues": 797,
                 "owner": "Significant-Gravitas",
                 "repo": "AutoGPT",
-                "stars": 188215,
+                "stars": 188230,
                 "topics": [
                   "agentic-ai",
                   "agents",
@@ -875,11 +917,11 @@
                 "id": 710601088,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:13:09Z",
-                "open_issues": 1366,
+                "last_commit": "2026-11-30T00:42:54Z",
+                "open_issues": 1363,
                 "owner": "crewAIInc",
                 "repo": "crewAI",
-                "stars": 61343,
+                "stars": 61364,
                 "topics": [
                   "agents",
                   "ai",
@@ -923,11 +965,11 @@
                 "id": 1224575142,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:38:05Z",
+                "last_commit": "2026-11-29T22:25:55Z",
                 "open_issues": 22,
                 "owner": "Orkas-AI",
                 "repo": "Orkas",
-                "stars": 8136,
+                "stars": 8141,
                 "topics": [
                   "agent-collaboration",
                   "agent-harness",
@@ -969,7 +1011,7 @@
                 "open_issues": 0,
                 "owner": "modelflare-ai",
                 "repo": "AnyModelBot",
-                "stars": 5125,
+                "stars": 5309,
                 "topics": [
                   "ai-agent",
                   "ai-assistant",
@@ -1007,8 +1049,8 @@
                 "id": 1430140009,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T00:02:09Z",
-                "open_issues": 189,
+                "last_commit": "2026-11-30T00:51:50Z",
+                "open_issues": 187,
                 "owner": "alexsergivan",
                 "repo": "kwant",
                 "stars": 700,
@@ -1049,8 +1091,8 @@
                 "id": 1239570688,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:52:01Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-29T23:52:18Z",
+                "open_issues": 4,
                 "owner": "5dive-ai",
                 "repo": "5dive",
                 "stars": 137,
@@ -1091,11 +1133,11 @@
                 "id": 1423435354,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T14:16:23Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T20:46:27Z",
+                "open_issues": 14,
                 "owner": "sarthakguptadev",
                 "repo": "AppuBot",
-                "stars": 61,
+                "stars": 66,
                 "topics": [
                   "agent-team",
                   "ai-agents",
@@ -1141,10 +1183,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:29:29Z",
-                "open_issues": 441,
+                "open_issues": 444,
                 "owner": "microsoft",
                 "repo": "semantic-kernel",
-                "stars": 28813,
+                "stars": 28817,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1201,11 +1243,11 @@
                 "id": 1208414797,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T23:40:33Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T00:42:43Z",
+                "open_issues": 1,
                 "owner": "ZhuLinsen",
                 "repo": "alphasift",
-                "stars": 612,
+                "stars": 627,
                 "topics": [
                   "a-shares",
                   "agent-skill",
@@ -1258,7 +1300,7 @@
             "open_issues": 593,
             "owner": "RVC-Project",
             "repo": "Retrieval-based-Voice-Conversion-WebUI",
-            "stars": 39361,
+            "stars": 39382,
             "topics": [
               "audio-analysis",
               "change",
@@ -1285,7 +1327,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:05:38.893Z",
+    "last_updated": "2026-11-30T00:54:48.389Z",
     "original_repository_info": {
       "archived": false,
       "description": "Huge AI models catalog. A curated list of AI tools, platforms, and resources across various domains.",
@@ -1293,8 +1335,8 @@
       "id": 660538103,
       "language": "HTML",
       "license": "GPL-3.0",
-      "last_commit": "2026-11-27T16:49:23Z",
-      "open_issues": 26,
+      "last_commit": "2026-11-29T16:48:38Z",
+      "open_issues": 19,
       "owner": "mehmetkahya0",
       "repo": "AI-Catalog",
       "stars": 505,
@@ -1321,7 +1363,7 @@
         "summarizer"
       ]
     },
-    "original_repository_sha": "2a492e83a41662c654bb73ae1488ded4f6e128a1",
+    "original_repository_sha": "3a2d885c8f54783aaac0076bea9ad5e2ef611aca",
     "enhanced_repository": "enhansome/enhansome-AI-Catalog",
     "enhanced_repository_description": null,
     "title": "Awesome 🤖 Huge AI Catalog V3.0 with stars"

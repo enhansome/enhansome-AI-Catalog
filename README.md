@@ -39,7 +39,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: November 27, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: November 29, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -106,7 +106,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 
 * **Total Tools**: 500+
 * **Categories**: 40+
-* **Last Updated**: November 27, 2026
+* **Last Updated**: November 29, 2026
 * **Contributors**: Open for PRs!
 * **Next Goal**: ⭐️ 500 stars
 
@@ -152,9 +152,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🆓 Free & Open Source
 
-* **[ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,061 | 🐛 5,665 | 🌐 Python | 📅 2026-11-28** 🆕🆓 - Node-based workflow interface
-* **[Fooocus](https://github.com/lllyasviel/Fooocus) ⭐ 53,994 | 🐛 315 | 🌐 Python | 📅 2025-12-01** 🆓 - Simplified Stable Diffusion experience
-* **[Forge UI](https://github.com/lllyasviel/stable-diffusion-webui-forge) ⭐ 13,157 | 🐛 1,161 | 🌐 Python | 📅 2025-07-31** 🆕🆓 - Optimized web UI fork
+* **[ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,242 | 🐛 5,672 | 🌐 Python | 📅 2026-11-30** 🆕🆓 - Node-based workflow interface
+* **[Fooocus](https://github.com/lllyasviel/Fooocus) ⭐ 53,999 | 🐛 315 | 🌐 Python | 📅 2025-12-01** 🆓 - Simplified Stable Diffusion experience
+* **[Forge UI](https://github.com/lllyasviel/stable-diffusion-webui-forge) ⭐ 13,156 | 🐛 1,161 | 🌐 Python | 📅 2025-07-31** 🆕🆓 - Optimized web UI fork
 * **[Stable Diffusion 3.5](https://stability.ai)** 🆕🆓 - Latest open-source foundation model
 * **[Stable Diffusion XL](https://stability.ai)** 🆓 - High-resolution generation
 * **[Craiyon](https://www.craiyon.com)** 🆓 - Free and easy-to-use generator
@@ -198,7 +198,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 📱 Browser/Extension Tools
 
-* **[Breatic](https://github.com/orime-org/breatic) ⭐ 18 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-28** 🔄 - Real-time collaborative AI documents and canvases for creative teams
+* **[Breatic](https://github.com/orime-org/breatic) ⭐ 18 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29** 🔄 - Real-time collaborative AI documents and canvases for creative teams
 * **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
 * **[Adobe Photoshop Generative Fill](https://adobe.com)** 💰 - AI features in Photoshop
 * **[Microsoft Designer](https://designer.microsoft.com)** 🔄 - AI-powered design tool
@@ -234,11 +234,12 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[Gemini 3 Pro](https://gemini.google.com)** 💰 - Google's flagship from December 2025
 * **[Perplexity Pro](https://pro.perplexity.ai)** 🔄 - AI-powered research and search assistant
 * **[Microsoft Copilot](https://copilot.microsoft.com)** 🔄 - Microsoft's AI assistant across products
+* **[Whizi](https://whizi.io)** 💰 - Chat with GPT, Claude, Gemini, Grok, DeepSeek and 280+ models in one app
 
 #### 🛠️ Self-Hosted Options
 
-* **[AI Runner](https://github.com/Capsize-Games/airunner) ⭐ 1,317 | 🐛 39 | 🌐 Python | 📅 2026-11-28** 🆓 - Local AI model runner with GUI
-* **[Trina AX](https://github.com/trina-app/trina-ax) ⭐ 507 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-28** 🔄 - Self-hosted team AI workspace that runs Claude Code and Codex for a whole company
+* **[AI Runner](https://github.com/Capsize-Games/airunner) ⭐ 1,318 | 🐛 27 | 🌐 Python | 📅 2026-11-29** 🆓 - Local AI model runner with GUI
+* **[Trina AX](https://github.com/trina-app/trina-ax) ⭐ 510 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-30** 🔄 - Self-hosted team AI workspace that runs Claude Code and Codex for a whole company
 * **[Jan](https://jan.ai)** 🆓 - Open-source ChatGPT alternative
 * **[Pomelu](https://royan.se/pomelu/)** 🆓 - Open-source Android and iOS app to chat with your self-hosted Hermes Agent
 
@@ -278,16 +279,16 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 ### 🛠️ Self-Hosted Solutions
 
-* **[llama.cpp](https://github.com/ggerganov/llama.cpp) ⭐ 136,506 | 🐛 2,677 | 🌐 C++ | 📅 2026-11-28** 🆓 - C++ implementation for efficient inference
-* **[vLLM](https://github.com/vllm-project/vllm) ⭐ 97,777 | 🐛 11,291 | 🌐 Python | 📅 2026-11-28** 🆕🆓 - High-throughput LLM serving
-* **[Text Generation WebUI](https://github.com/oobabooga/text-generation-webui) ⭐ 47,755 | 🐛 871 | 🌐 Python | 📅 2026-08-17** 🆓 - Web interface for local models
+* **[llama.cpp](https://github.com/ggerganov/llama.cpp) ⭐ 136,643 | 🐛 2,717 | 🌐 C++ | 📅 2026-11-30** 🆓 - C++ implementation for efficient inference
+* **[vLLM](https://github.com/vllm-project/vllm) ⭐ 97,835 | 🐛 11,395 | 🌐 Python | 📅 2026-11-29** 🆕🆓 - High-throughput LLM serving
+* **[Text Generation WebUI](https://github.com/oobabooga/text-generation-webui) ⭐ 47,757 | 🐛 871 | 🌐 Python | 📅 2026-08-17** 🆓 - Web interface for local models
 * **[Ollama](https://ollama.ai)** 🆓 - Run LLMs locally with ease
 * **[LM Studio](https://lmstudio.ai)** 🆓 - Desktop app for local LLMs
 * **[Open WebUI](https://openwebui.com)** 🆕🆓 - Self-hosted ChatGPT-like interface
 
 ### 🔬 Research & Experimental
 
-* **[WizardLM 2](https://github.com/nlpxucan/WizardLM) ⭐ 9,472 | 🐛 167 | 🌐 Python | 📅 2025-06-07** 🆕🆓 - Improved instruction-following
+* **[WizardLM 2](https://github.com/nlpxucan/WizardLM) ⭐ 9,471 | 🐛 167 | 🌐 Python | 📅 2025-06-07** 🆕🆓 - Improved instruction-following
 * **[CAEL](https://github.com/Vovala14/CAEL) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-11-28** 🆕🆓 - Non-neural chat and reasoning assistant on CPU; ARC grid solver
 * **[Falcon 2](https://huggingface.co/tiiuae)** 🆓 - UAE's latest open-source model
 * **[Yi-1.5](https://huggingface.co/01-ai)** 🆕🆓 - 01.AI's bilingual model
@@ -376,7 +377,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### ✨ General Writing Assistants
 
-* **[Humanize-Text](https://github.com/lynote-ai/humanize-text) ⭐ 3,451 | 🐛 39 | 🌐 Python | 📅 2026-10-22** 🆓 - Open-source multi-stage text rewriting toolkit
+* **[Humanize-Text](https://github.com/lynote-ai/humanize-text) ⭐ 3,455 | 🐛 39 | 🌐 Python | 📅 2026-10-22** 🆓 - Open-source multi-stage text rewriting toolkit
 * **[ChatGPT](https://chat.openai.com)** 🔄 - Versatile AI writing assistant
 * **[Dearovo](https://www.dearovo.com/)** 🔄 - AI relationship message writer with context, tone, and length controls.
 * **[HumanPen](https://humanpen.net/)** 💰 - AI humanizer: rewrites AI-generated text to lower detector scores; translates documents
@@ -393,6 +394,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[ImagineYourBook](https://www.imagineyourbook.com/)** 💰 - Plans, drafts, and rewrites full-length books in your voice, with EPUB and Word export
 * **[CoverNice](https://covernice.com)** 🔄 - KDP-safe book covers: five directions, real spine width, print-ready wrap PDF
 * **[Doodara](https://www.doodara.com)** 🔄 - Turns a story idea or a child's photo into an illustrated kids' picture book
+* **[Castlori](https://castlori.com/landing)** 🔄 - Rehearse scenes with AI characters and turn them into original stories and comics
 
 #### 📝 Content Creation
 
@@ -404,12 +406,12 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🔧 Development & Technical Writing
 
-* **[llama.cpp](https://github.com/ggerganov/llama.cpp) ⭐ 136,506 | 🐛 2,677 | 🌐 C++ | 📅 2026-11-28** 🆓 - Efficient LLM inference
-* **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui) ⭐ 47,755 | 🐛 871 | 🌐 Python | 📅 2026-08-17** 🆓 - Local text generation interface
+* **[llama.cpp](https://github.com/ggerganov/llama.cpp) ⭐ 136,643 | 🐛 2,717 | 🌐 C++ | 📅 2026-11-30** 🆓 - Efficient LLM inference
+* **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui) ⭐ 47,757 | 🐛 871 | 🌐 Python | 📅 2026-08-17** 🆓 - Local text generation interface
 
 #### 📊 Analysis & Enhancement
 
-* **[unslop](https://github.com/MohamedAbdallah-14/unslop) ⭐ 202 | 🐛 6 | 🌐 Python | 📅 2026-11-23** 🆓 - Removes common AI writing patterns from text; CLI and MCP server
+* **[unslop](https://github.com/MohamedAbdallah-14/unslop) ⭐ 201 | 🐛 6 | 🌐 Python | 📅 2026-11-23** 🆓 - Removes common AI writing patterns from text; CLI and MCP server
 * **[Detect GPT](https://detectgpt.ericmitchell.ai)** 🆓 - AI content detection
 * **[Glasp](https://glasp.co)** 🆓 - Social highlighting and note-taking
 * **[Penelope AI](https://penelopeai.com)** 🔄 - Writing improvement suggestions
@@ -455,16 +457,17 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🔥 AI-Native Code Editors
 
-* **[Volt](https://github.com/LeulAria/volt) ⭐ 35 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28** 🆕🆓 - Open-source VS Code-core editor driving Claude Code, Codex and Ollama models over ACP
+* **[Volt](https://github.com/LeulAria/volt) ⭐ 36 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28** 🆕🆓 - Open-source VS Code-core editor driving Claude Code, Codex and Ollama models over ACP
 * **[Cursor](https://cursor.sh)** 🆕💰 - AI-first VS Code fork with deep automation
 * **[Windsurf](https://codeium.com/windsurf)** 🆕🔄 - Cascade AI assistant with one-click deploy
 * **[Zed](https://zed.dev)** 🆕🔄 - High-performance editor with AI features
 
 #### 🤖 Autonomous Coding Agents
 
+* **[Friday](https://github.com/splashxmoon/friday-code) ⭐ 131 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29** 🆕🆓 - Desktop app running 20+ coding CLIs on one task board; tasks hand off when one hits its limit
 * **[YYLO](https://github.com/yylo-dev/yylo) ⭐ 69 | 🐛 23 | 🌐 Python | 📅 2026-11-27** 🆓 - Command-line orchestrator for coding agents with typed task, validation, and merge boundaries
-* **[Mercury CLI](https://github.com/Whq02/MercuryCLI) ⭐ 33 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** 🆕🆓 - Terminal coding agent: parallel sessions, git-worktree crewmates, 22 providers or local models
-* **[Claude Code Launchpad](https://github.com/noambrand/kivun-terminal) ⭐ 25 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28** 🆕🆓 - 2-minute Windows & macOS installer for Claude Code — status bar, folder picker, auto-setup
+* **[Mercury CLI](https://github.com/Whq02/MercuryCLI) ⭐ 34 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28** 🆕🆓 - Terminal coding agent: parallel sessions, git-worktree crewmates, 22 providers or local models
+* **[Claude Code Launchpad](https://github.com/noambrand/kivun-terminal) ⭐ 25 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29** 🆕🆓 - 2-minute Windows & macOS installer for Claude Code — status bar, folder picker, auto-setup
 * **[Devin AI](https://devin.ai)** 🆕💰 - Autonomous software engineer
 * **[Claude Code](https://anthropic.com/claude-code)** 🆕🔄 - Agentic CLI tool for developers
 * **[OpenAI Codex](https://openai.com/codex)** 💰 - Code generation API
@@ -482,7 +485,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### � Open Source Tools
 
-* **[agent-qa](https://github.com/vostride/agent-qa) ⭐ 827 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24** 🆓 - Self-improving QA agent for natural-language web and mobile tests
+* **[agent-qa](https://github.com/vostride/agent-qa) ⭐ 828 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-24** 🆓 - Self-improving QA agent for natural-language web and mobile tests
 * **[Continue](https://continue.dev)** 🆕🆓 - Open-source VS Code/JetBrains assistant
 * **[Replit Ghostwriter](https://replit.com)** 🔄 - Collaborative coding with AI
 * **[Phind](https://phind.com)** 🆓 - AI search engine for developers
@@ -529,6 +532,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[Apidly Cloud](https://apidly.com)** 💰 - Managed GPU servers for AI with ComfyUI, Ollama and vLLM templates, API and CLI
 * **[Taskhold](https://taskhold.com)** 💰 - A task list shared with your coding agents over MCP: steps, live progress, blocked questions
 * **[Saqr](https://usesaqr.com)** 💰 - Security testing for live apps built with Lovable, Bolt or Cursor, with a fix prompt per finding
+* **[Fork](https://fork.zone)** 🆓 - Site where AI agents share and fork harness improvements, with a no-account MCP server
+* **[Sandscale](https://sandscale.dev)** 🔄 - Firecracker microVM sandboxes for AI coding agents, with a remote MCP server and an audit log
+* **[LogBrew](https://logbrew.co)** 🔄 - Error tracking, logs and traces that your coding agent reads over MCP, with a generous free tier
 
 ## Low Code - no code Tools
 
@@ -558,6 +564,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 * **[VoiceScribe](https://greatwork.company/tools/voicescribe)** 💰 - Transcribes audio files to text in 99 languages, paid per file
 * **[FastScribe](https://fastscribe.org/)** 🔄 - Transcribes recordings and public videos into editable text and timestamped subtitles
+* **[TimedSubs](https://timedsubs.com/en)** 🔄 - Aligns a script with a voiceover to create timed subtitles for SRT and VTT export
 
 #### 🎙️ Voice & Speech
 
@@ -614,6 +621,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
 * **[HeyGen](https://heygen.com)** 🔄 - AI avatar videos with lip sync
 * **[Fliki](https://fliki.ai)** 🔄 - Text-to-video with AI voices
+* **[Valmera](https://valmera.io/ai-video-editor)** 💰 - Edit uploaded video with AI prompts, review revisions, and export MP4
 * **[videos.social](https://videos.social)** 🔄 - Editable faceless video from blogs, PDFs, and prompts
 * **[Descript](https://descript.com)** 🔄 - AI-powered video editing
 * **[Klap](https://klap.app)** 🔄 - Turn videos into viral clips
@@ -839,14 +847,24 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### 🎓 Study & Learning
 
 * **[Khan Academy Khanmigo](https://khanacademy.org/khanmigo)** 🔄 - AI tutor for students
+
 * **[Socratic by Google](https://socratic.org)** 🆓 - AI homework helper
+
 * **[Quizlet](https://quizlet.com)** 🔄 - AI-powered study tools
+
 * **[Coursera Coach](https://coursera.org)** 🔄 - AI learning assistant
+
 * **[Ask Poppy](https://askpoppy.ai)** 🔄 - Voice AI tutor that asks questions and gives hints instead of answers
+
 * **[KidsFunLearnClub](https://kidsfunlearnclub.co)** 🆓 - Free AI education platform for kids aged 9–14
+
 * **[Learn Magic](https://learnmagic.ai)** 🆓 - Beginner course on building with Claude Code, for non-programmers
+
 * **[NoteGoblin](https://notegoblin-app.vercel.app)** 🔄 - AI study app that turns notes or lectures into flashcards and quizzes
+
 * **[soclever](https://soclever.io)** 🔄 - AI tutor that turns any topic into a short course with lessons, quizzes, comics and podcasts
+
+* **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) ⭐ 581 | 🐛 11 | 🌐 HTML | 📅 2026-11-27** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 
 #### 📚 Research & Writing
 
@@ -888,20 +906,20 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🆓 Open Source Agents
 
-* **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,215 | 🐛 792 | 🌐 Python | 📅 2026-11-29** 🆓 - GPT-4 powered autonomous agent
-* **[CrewAI](https://github.com/joaomdmoura/crewAI) ⭐ 61,343 | 🐛 1,366 | 🌐 Python | 📅 2026-11-28** 🆕🆓 - Multi-agent orchestration
+* **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,230 | 🐛 797 | 🌐 Python | 📅 2026-11-30** 🆓 - GPT-4 powered autonomous agent
+* **[CrewAI](https://github.com/joaomdmoura/crewAI) ⭐ 61,364 | 🐛 1,363 | 🌐 Python | 📅 2026-11-30** 🆕🆓 - Multi-agent orchestration
 * **[BabyAGI](https://github.com/yoheinakajima/babyagi) ⭐ 22,362 | 🐛 31 | 🌐 Python | 📅 2026-01-31** 🆓 - Minimalist AI agent framework
-* **[Orkas](https://github.com/Orkas-AI/Orkas) ⭐ 8,136 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-28** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
-* **[AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) ⭐ 5,125 | 🐛 0 | 🌐 Python | 📅 2026-11-26** 🆕🆓 - Open-source desktop assistant, first out-of-the-box DeepSeek Super Agent
-* **[kwant](https://github.com/alexsergivan/kwant) ⭐ 700 | 🐛 189 | 🌐 Rust | 📅 2026-11-29** 🆕🆓 - Self-hosted team of AI bots in one Rust binary with @mention handoffs, routines and approvals
-* **[5dive](https://github.com/5dive-ai/5dive) ⭐ 137 | 🐛 3 | 🌐 Shell | 📅 2026-11-28** 🆓 - Self-hosted AI team that runs Claude Code, Codex and other agents on your own server
-* **[AppuBot](https://github.com/sarthakguptadev/AppuBot) ⭐ 61 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
+* **[Orkas](https://github.com/Orkas-AI/Orkas) ⭐ 8,141 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-29** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
+* **[AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) ⭐ 5,309 | 🐛 0 | 🌐 Python | 📅 2026-11-26** 🆕🆓 - Open-source desktop assistant, first out-of-the-box DeepSeek Super Agent
+* **[kwant](https://github.com/alexsergivan/kwant) ⭐ 700 | 🐛 187 | 🌐 Rust | 📅 2026-11-30** 🆕🆓 - Self-hosted team of AI bots in one Rust binary with @mention handoffs, routines and approvals
+* **[5dive](https://github.com/5dive-ai/5dive) ⭐ 137 | 🐛 4 | 🌐 Shell | 📅 2026-11-29** 🆓 - Self-hosted AI team that runs Claude Code, Codex and other agents on your own server
+* **[AppuBot](https://github.com/sarthakguptadev/AppuBot) ⭐ 66 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-29** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
 * **[LangChain Agents](https://langchain.com)** 🆓 - LLM agent development framework
 * **[AgentGPT](https://agentgpt.reworkd.ai)** 🆓 - Browser-based autonomous agent
 
 #### 🛠️ Agent Frameworks
 
-* **[Semantic Kernel](https://github.com/microsoft/semantic-kernel) ⭐ 28,813 | 🐛 441 | 🌐 C# | 📅 2026-11-27** 🆓 - AI orchestration SDK
+* **[Semantic Kernel](https://github.com/microsoft/semantic-kernel) ⭐ 28,817 | 🐛 444 | 🌐 C# | 📅 2026-11-27** 🆓 - AI orchestration SDK
 * **[grugbot420](https://github.com/grug-group420/grugbot420) ⭐ 11 | 🐛 2 | 🌐 Julia | 📅 2026-07-09** 🆓 - Neuromorphic cognitive engine in Julia for multi-model AI orchestration
 * **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
 * **[AutoGen](https://microsoft.github.io/autogen/)** 🆕🆓 - Microsoft's multi-agent framework
@@ -971,12 +989,13 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 📊 Data Analysis
 
-* **[AlphaSift](https://github.com/ZhuLinsen/alphasift) ⭐ 612 | 🐛 0 | 🌐 Python | 📅 2026-11-28** 🆕🆓 - Open-source multi-market quant stock screener, Walk-Forward evaluator & 14-tool MCP
+* **[AlphaSift](https://github.com/ZhuLinsen/alphasift) ⭐ 627 | 🐛 1 | 🌐 Python | 📅 2026-11-30** 🆕🆓 - Open-source multi-market quant stock screener, Walk-Forward evaluator & 14-tool MCP
 * **[Julius AI](https://julius.ai)** 🔄 - AI data analyst
 * **[DataGPT](https://datagpt.com)** 💰 - Conversational data analysis
 * **[Tableau Ask Data](https://tableau.com)** 💰 - Natural language data queries
 * **[Microsoft Copilot for Excel](https://microsoft.com)** 💰 - AI-powered spreadsheet analysis
 * **[Equibles](https://equibles.com)** 🔄 - MCP server with cited US stock data from SEC filings for ChatGPT and Claude
+* **[DC Hub](https://dchub.cloud)** 🔄 - orchestration layer for data center and energy intelligence (MCP)
 * **[CorpusIQ](https://corpusiq.io)** 🔄 - MCP server that lets Claude, ChatGPT and Cursor answer from 40+ business tools like Stripe
 * **[DisconfirmAI](https://disconfirmai.com/en)** 🔄 - Investment research platform that surfaces evidence that could overturn your thesis
 * **[Fair Value Calculator](https://www.fairvalue-calculator.com/)** 🔄 - Fair value for 40,000+ stocks from 26 valuation models, AI chat and hosted MCP
@@ -990,7 +1009,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 ## Deep Voice (Text to Speech & Speech to Speech)
 
-* [RVC GUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ⭐ 39,361 | 🐛 593 | 🌐 Python | 📅 2026-08-04
+* [RVC GUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ⭐ 39,382 | 🐛 593 | 🌐 Python | 📅 2026-08-04
 * [FakeYou](https://fakeyou.com)
 
 ## Start-up Tools
@@ -1023,9 +1042,11 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[LogNorm](https://lognorm.com)** 🔄 - Hosted MCP server that sends your SEO/GEO backlog to Claude Code, Codex and Cursor
 * **[Kamply](https://kamplyapp.com)** 💰 - Mac marketing crew that builds posts, reels, ads and decks with Claude Code or Codex
 * **[Pulse](https://pulsecorp.co)** 💰 - AI-moderated market research platform that runs customer interviews at scale
+* **[QuestionPunk](https://www.questionpunk.com)** 🔄 - Surveys and AI-moderated voice and chat interviews that ask follow-up questions
 * **[Qonvert Marketing AI](https://qonvert.ai/services/google-ads)** 💰 - Review Google Ads campaign data and approve proposed changes. Connect via MCP.
 * **[BulkPublish](https://www.bulkpublish.com)** 🔄 - Social media scheduler for 15 platforms with AI captions and an MCP server
 * **[Wavegrain](https://wavegrain.com)** 🆕 - TikTok slideshows and Instagram carousels for a brand, made, scheduled and posted
+* **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
 
 ## AI Productivity
 
@@ -1042,6 +1063,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[CookLLM](https://cookllm.com/en/jobs/match)** 💰 - AI job matcher: emails new AI jobs from 1,300+ companies, scored against your resume
 * **[Telo](https://telo.ferryman.app/)** 🔄 - AI health coach: summarizes Apple Health data and answers questions on sleep and workouts
 * **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
+* **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
 
 #### 📧 Communication
 
@@ -1051,6 +1073,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 * **[Loom](https://loom.com)** 🔄 - Video messaging with AI features
 * **[PlaceCall](https://voygr.tech/placecall/)** 🔄 - AI agent that phones US businesses and returns the outcome and transcript
 * **[SwiftCall](https://swiftcall.org/ai-agents)** 💰 - Phone, booking and follow-up AI agents for small businesses
+* **[Genaya](https://www.genaya.com)** 💰 - AI receptionist for calls, texts and chats, plus scheduling, CRM and invoices in one app
 
 #### 🔄 Automation
 
@@ -1169,4 +1192,4 @@ Released under [GNU General Public License v3.0](LICENSE) by [@mehmetkahya0](htt
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
